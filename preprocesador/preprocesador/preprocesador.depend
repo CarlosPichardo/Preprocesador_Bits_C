@@ -1,0 +1,5 @@
+# depslib dependency file v1.0
+1795721999 source:c:\temp\ejemplosc\preprocesador\preprocesador\main.c
+	<stdint.h>
+	<stdio.h>
+

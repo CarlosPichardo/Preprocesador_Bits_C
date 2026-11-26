@@ -1,0 +1,5 @@
+build/
+salida/
+build_log.txt
+*.exe
+*.o
